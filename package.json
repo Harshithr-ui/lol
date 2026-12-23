@@ -1,0 +1,35 @@
+{
+  "name": "noor-loyalty",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "button": "node scripts/button.js",
+    "secrets": "node scripts/secrets.js",
+    "preview": "node scripts/preview.js",
+    "check": "node scripts/check.js",
+    "smoke": "node scripts/smoke.js"
+  },
+  "dependencies": {
+    "node-forge": "^1.4.0",
+    "fflate": "^0.8.2",
+    "adm-zip": "0.5.16",
+    "bcryptjs": "^3.0.2",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.2.1",
+    "google-auth-library": "^10.5.0",
+    "helmet": "^8.1.0",
+    "html5-qrcode": "2.3.8",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.16.3",
+    "qrcode": "^1.5.4",
+    "sharp": "^0.34.5",
+    "zod": "^4.1.12"
+  }
+}

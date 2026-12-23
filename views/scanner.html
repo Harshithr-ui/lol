@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>{{shop}} · Staff scanner</title>
+<link rel="stylesheet" href="/css/style.css"><link rel="stylesheet" href="/css/staff.css">
+<script defer src="/scanner.js"></script><script type="module" src="/js/staff.js"></script></head>
+<body data-shop="{{slug}}"><section id="scan" hidden><div id="camera"></div><div class="frame"></div>
+<div class="bar"><strong id="name"></strong><button id="tools">Counter tag</button><button id="logout">Sign out</button></div>
+<footer><p id="status" aria-live="polite">Point the camera at a card</p><button hidden id="retry">Retry camera</button><div id="today"></div><!--INSTALL--></footer></section>
+<section id="overlay" hidden><div id="seal"><svg viewBox="0 0 100 100"><path d="M23 50L43 70L80 30" pathLength="1" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h2 id="result"></h2><p id="detail"></p><button id="redeem" class="primary">Redeem reward</button><button id="cancel">Back to scanner</button></section><dialog id="shop-tools"><button id="close" aria-label="Close">×</button><h2>Scan to join</h2>
+<p id="shop-title"></p><img id="join" alt="Shop join QR"><p>Show this code to new customers.</p>
+<form id="change-theme" hidden><label>Card theme<select id="new-theme"><option value="chai">Chai</option><option value="rose">Rose</option><option value="mint">Mint</option><option value="aurora">Aurora</option></select></label>
+<button class="primary">Update theme</button></form>
+<p id="theme-result" role="status"></p></dialog></body></html>

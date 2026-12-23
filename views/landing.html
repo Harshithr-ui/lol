@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme:light)" content="#fcf8ef">
+<meta name="theme-color" media="(prefers-color-scheme:dark)" content="#191410">
+<title>Noor · Loyalty</title><link rel="icon" href="/cup.svg"><link rel="stylesheet" href="/css/style.css">
+<script type="module" src="/js/customer.js"></script></head><body class="landing"><header><div class="brand"><img src="/cup.svg" alt=""><span></span></div><nav><button id="help">How it works</button><button id="mode" aria-label="Switch light or dark mode"></button></nav></header><main><div class="intro">
+<div class="eyebrow"><i></i> Loyalty club</div>
+<h1>A little love<br>for <em>regulars.<svg viewBox="0 0 290 22" aria-hidden="true"><path d="M3 19Q122 -8 285 12Q114 2 3 19" fill="currentColor"/></svg></em></h1>
+<p id="offer"></p></div><section class="display"><div class="stack"><div id="mount"></div></div><button id="flip"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 8H4V3m0 5a9 9 0 1 1-1 7M4 8h5"/></svg>Tap to flip</button></section><div class="actions">
+<div class="buttons"><a id="wallet" class="primary">Add to Google Wallet</a>
+<a id="open">Open my card <span>↗</span></a></div>
+<small>No app. Your card lives in Google Wallet.</small><div id="iphone" hidden>
+  <a id="apple" class="apple-add" hidden>Add to Apple Wallet</a>
+  <div class="phone-tools">
+    <button id="copy"><svg viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5q0-2-2-2H5Q3 3 3 5v8q0 2 2 2"/></svg><span>Copy my card link</span></button>
+    <button id="shine" hidden>Enable shine</button>
+  </div>
+  <aside id="install" hidden><button id="dismiss" aria-label="Dismiss tip">×</button>
+    <strong>Keep your card one tap away</strong>
+    <p>In Safari, tap Share <svg viewBox="0 0 24 24"><path d="M6 9H4v12h16V9h-2M12 14V2m-4 4 4-4 4 4"/></svg>, choose <b>Add to Home Screen</b>, then tap <b>Add</b>.</p>
+  </aside>
+</div><p id="notice" role="status"></p></div></main><dialog><button id="close" aria-label="Close">×</button><h2>How it works</h2><ol><li>Save your card in Google Wallet or open it here.</li><li>Show your QR at checkout for one stamp per eligible purchase.</li><li id="terms"></li></ol><button disabled class="mute">Sound off</button></dialog></body></html>

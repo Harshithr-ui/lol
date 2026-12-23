@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Owner · Loyalty club</title><link rel="stylesheet" href="/css/style.css"><link rel="stylesheet" href="/css/admin.css"><script type="module" src="/js/admin.js"></script>
+<body><header><div class="brand"><img src="/cup.svg" alt="">Shop studio</div><button id="exit" hidden>Sign out</button></header>
+<form id="auth"><h2>Manage your shop</h2><p>Use your shop key or the platform administrator key.</p><label>Owner key<input type="password" required id="key" autocomplete="current-password"></label><button class="primary">Sign in</button></form>
+<div id="studio" hidden><div class="row"><h2>Your shops</h2><button class="primary" id="add">New shop</button></div>
+<div id="shops"></div><small id="sync"></small>
+<section><form id="editor"><h2>Card details</h2>
+<fieldset class="wide" id="starters"><legend>Start with a preset</legend>
+<button type="button" data-template="chai">Tea stall</button><button type="button" data-template="rose">Bakery</button><button type="button" data-template="mint">Juice bar</button><button type="button" data-template="aurora">Coffee bar</button>
+<small>Sets the theme, reward and stamp goal. You can edit each one.</small></fieldset>
+<label>Shop name<input name="name" maxlength="40" required></label><label>Shop link ID<input name="id" pattern="[a-z0-9]+(\x2D[a-z0-9]+)*" maxlength="48" required></label>
+<label>Italic word in name<input name="accent_word" maxlength="40"></label>
+<fieldset class="wide" id="palette"><legend>Card theme</legend>
+<label><input type="radio" name="theme" value="chai" checked>Chai</label>
+<label><input type="radio" name="theme" value="rose">Rose</label>
+<label><input type="radio" name="theme" value="mint">Mint</label>
+<label><input type="radio" name="theme" value="aurora">Aurora</label></fieldset>
+<label class="wide">When customers scan the counter tag
+<select name="entry_mode"><option value="auto">Automatic · match the phone</option><option value="choice">Let customers choose · Wallet or web</option><option value="web">Open the web card directly</option></select></label>
+<label class="wide grant"><input id="staff-style" type="checkbox"> Allow staff to change this shop’s card theme</label>
+<label>Stamp goal<input name="goal" type="number" min="6" max="12" required></label>
+<label>Cooldown in minutes<input name="cooldown_minutes" type="number" min="0" max="10080" required></label>
+<label class="wide">Reward<input name="reward_text" maxlength="40" required></label>
+<label class="wide">Shop address (optional)<input name="address" maxlength="180"></label>
+<label>Latitude<input name="lat" type="number" step="any" min="-90" max="90"></label>
+<label>Longitude<input name="lng" type="number" step="any" min="-180" max="180"></label>
+<label class="wide">Staff PIN · 4 to 8 digits<input name="pin" type="password" inputmode="numeric" pattern="[0-9]{4,8}" autocomplete="new-password"></label>
+<label class="wide">Logo · up to 1 MB<input type="file" id="logo" accept="image/jpeg,image/png,image/webp"></label>
+<label class="wide"><input id="remove" type="checkbox"> Remove current logo</label>
+<button class="primary wide">Save shop</button></form>
+<aside><div id="mount"></div><small>Tap to flip the preview</small><a id="visit">Open customer page ↗</a>
+<div id="counter" hidden>
+<h3>Counter tag</h3>
+<p>Customers scan this to join. Keep the same code when changing the theme or opening option.</p>
+<img id="join-image" alt="Shop enrollment QR">
+<output id="public-url"></output>
+<div class="links"><button id="copy-url">Copy link</button><a id="save-qr" download>Download QR</a></div>
+<details class="staff-setup"><summary>Set up the staff phone</summary>
+<p>Scan this once on the staff phone. Choose <b>Add scanner to Home Screen</b>, then open the new icon and enter the PIN.</p>
+<img id="staff-setup" alt="Staff setup QR, requires a PIN"><output id="staff-url"></output>
+<div class="links"><a id="staff-link">Open scanner</a><button id="copy-staff">Copy staff link</button></div>
+<small>Keep this setup QR behind the counter. Customers use the join QR above.</small></details>
+<button id="wallet-sync" hidden>Sync Wallet</button><div id="access" hidden><h3>Shop owner access</h3>
+<p>Give the owner this shop’s key. Keep the platform key private.</p>
+<button id="issue"></button><output id="owner-result" hidden></output></div>
+</div></aside></section>
+<div class="row"><h2>Recent activity</h2><button id="refresh">Refresh</button></div><div id="log"></div></div>
+<p role="status" id="message"></p></body></html>
